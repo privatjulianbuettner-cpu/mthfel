@@ -1,8 +1,0 @@
-DOMAIN = "generic_doorbell"
-CONF_STREAM_URL = "stream_url"
-CONF_SNAPSHOT_URL = "snapshot_url"
-CONF_UNLOCK_URL = "unlock_url"
-CONF_UNLOCK_METHOD = "unlock_method"
-CONF_AUTH = "auth"
-CONF_WEBHOOK_ID = "webhook_id"
-SIGNAL_RING = "generic_doorbell_ring_{}"

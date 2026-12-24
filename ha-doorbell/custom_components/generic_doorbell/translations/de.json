@@ -1,0 +1,58 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Türklingel",
+        "data": {
+          "name": "Name",
+          "stream_url": "RTSP-Stream-URL",
+          "snapshot_url": "Snapshot-URL (optional)",
+          "unlock_url": "Türöffner-URL",
+          "unlock_method": "HTTP-Methode",
+          "username": "Benutzername",
+          "password": "Passwort",
+          "auth": "Anmeldeverfahren",
+          "verify_ssl": "SSL-Zertifikat prüfen"
+        }
+      },
+      "reconfigure": {
+        "title": "Ändern",
+        "data": {
+          "name": "Name",
+          "stream_url": "RTSP-Stream-URL",
+          "snapshot_url": "Snapshot-URL (optional)",
+          "unlock_url": "Türöffner-URL",
+          "unlock_method": "HTTP-Methode",
+          "username": "Benutzername",
+          "password": "Passwort",
+          "auth": "Anmeldeverfahren",
+          "verify_ssl": "SSL-Zertifikat prüfen"
+        }
+      },
+      "webhook": {
+        "title": "Klingel-Webhook",
+        "description": "Trage in der Klingel als Aktion beim Läuten ein: http://<HA-IP>:8123{path}"
+      }
+    },
+    "abort": {
+      "reconfigure_successful": "Gespeichert"
+    }
+  },
+  "entity": {
+    "camera": {
+      "live": {
+        "name": "Livebild"
+      }
+    },
+    "button": {
+      "unlock": {
+        "name": "Tür öffnen"
+      }
+    },
+    "event": {
+      "ring": {
+        "name": "Klingel"
+      }
+    }
+  }
+}
